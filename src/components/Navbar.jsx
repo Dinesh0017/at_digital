@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import logo from "../assets/logo.png";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -10,36 +11,35 @@ const Navbar = () => {
         <div className="flex items-center space-x-2">
           <img src={logo} alt="Logo" className="h-8" />
         </div>
-
         {/* Desktop nav */}
         <nav className="hidden md:flex space-x-6 text-sm uppercase">
           <a
-            href="#services"
-            className="hover:text-[#F28D35] transition-colors duration-200"
+            href="/services"
+            className="hover:text-secondary transition-colors duration-200"
           >
             Services
           </a>
           <a
-            href="#about"
-            className="hover:text-[#F28D35] transition-colors duration-200"
+            href="/about"
+            className="hover:text-secondary transition-colors duration-200"
           >
             About Us
           </a>
           <a
-            href="#contact"
-            className="hover:text-[#F28D35] transition-colors duration-200"
+            href="/contact"
+            className="hover:text-secondary transition-colors duration-200"
           >
             Contact Us
           </a>
           <a
-            href="#careers"
-            className="hover:text-[#F28D35] transition-colors duration-200"
+            href="/careers"
+            className="hover:text-secondary transition-colors duration-200"
           >
             Careers
           </a>
         </nav>
 
-        {/* Hamburger button (mobile only) */}
+        {/* Hamburger button */}
         <button
           className="md:hidden focus:outline-none"
           onClick={() => setIsOpen(!isOpen)}
@@ -78,29 +78,36 @@ const Navbar = () => {
       {isOpen && (
         <nav className="md:hidden bg-white px-6 pb-4 space-y-3 uppercase text-sm text-black">
           <a
-            href="#services"
-            className="block hover:text-[#F28D35] transition-colors duration-200"
+            href="/"
+            className="block hover:text-secondary transition-colors duration-200"
+            onClick={() => setIsOpen(false)}
+          >
+            Home
+          </a>
+          <a
+            href="/services"
+            className="block hover:text-secondary transition-colors duration-200"
             onClick={() => setIsOpen(false)}
           >
             Services
           </a>
           <a
-            href="#about"
-            className="block hover:text-[#F28D35] transition-colors duration-200"
+            href="/about"
+            className="block hover:text-secondary transition-colors duration-200"
             onClick={() => setIsOpen(false)}
           >
             About Us
           </a>
           <a
-            href="#contact"
-            className="block hover:text-[#F28D35] transition-colors duration-200"
+            href="/contact"
+            className="block hover:text-secondary transition-colors duration-200"
             onClick={() => setIsOpen(false)}
           >
             Contact Us
           </a>
           <a
-            href="#careers"
-            className="block hover:text-[#F28D35] transition-colors duration-200"
+            href="/careers"
+            className="block hover:text-secondary transition-colors duration-200"
             onClick={() => setIsOpen(false)}
           >
             Careers

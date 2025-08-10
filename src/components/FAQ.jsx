@@ -49,7 +49,7 @@ const FAQ = () => {
                 <span className="font-bold">{isOpen ? "−" : "+"}</span>
               </div>
               {isOpen && faq.answer && (
-                <p className="mt-3 text-gray-400">{faq.answer}</p>
+                <p className="mt-3 text-subtle">{faq.answer}</p>
               )}
             </div>
           );

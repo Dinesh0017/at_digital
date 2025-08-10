@@ -9,6 +9,7 @@ const Hero = () => {
         alt="Hero"
         className="w-full h-auto object-cover"
       />
+      {/* Overlay */}
       <div
         className="
           p-6
@@ -24,10 +25,7 @@ const Hero = () => {
           We Crush Your Competitors, Goals, And Sales Records - Without The B.S.
         </h1>
         <button
-          className="px-5 py-2 rounded font-semibold"
-          style={{
-            backgroundColor: "#FF5722",
-          }}
+          className="px-5 py-2 rounded font-semibold bg-secondary"
         >
           GET FREE CONSULTATION
         </button>

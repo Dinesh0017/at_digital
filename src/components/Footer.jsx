@@ -5,6 +5,7 @@ const Footer = () => {
   return (
     <footer className="bg-primary text-white mt-16">
       <div className="max-w-7xl mx-auto grid md:grid-cols-4 gap-8 py-12 px-6">
+        
         {/* Logo + Paragraph */}
         <div className="md:col-span-2">
           <h3 className="text-lg font-semibold flex items-center space-x-2 md:justify-start">
